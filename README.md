@@ -31,4 +31,4 @@ They're currently all written in hex code, but you can use whatever. Although, t
 - **PRIMARY-LIGHT**: This color should be almost indistinguishable from white!
 - **MID & DARK**: These are the gray elements used for tags, menus, etc. You can really make them any color you want, but be careful of how they'll interact with the primary colors.
 
-While I encourage you to customize your skin as you please, I also ask that if you reupload your changes that you link back to this original!
+
