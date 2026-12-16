@@ -1,0 +1,855 @@
+/* colors */
+:root {
+    --primary: #606060;
+    --primary-dark: #363636;
+    --primary-light: #fafafa;
+    --mid: #eee;
+    --dark: #d3d3d3;
+}
+
+img.logo {
+    filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(7445%) hue-rotate(100deg) brightness(88%) contrast(90%);
+}
+
+
+
+
+/* main */
+#header ul.primary,
+#footer {
+    background: linear-gradient(var(--primary), var(--primary-dark));
+    box-shadow: none;
+    border-top: 2px solid var(--primary-dark);
+    border-bottom: 2px solid var(--primary);
+}
+
+#header .heading a {
+  color: var(--primary);
+}
+header {
+    background: linear-gradient(white, var(--primary-light)50%);
+    box-shadow: none;
+}
+
+
+
+
+
+
+body {
+    background: radial-gradient(var(--primary-light), white 80%);
+    color: black;
+    font-size: 16px;
+}
+body a:hover {
+    color: var(--primary);
+}
+#header .menu {
+    background:var(--mid);
+    border-bottom-left-radius: 1em;
+    border-bottom-right-radius: 1em;
+    overflow: hidden;
+}
+#header .menu li {
+    border: none;
+    margin: 0;
+}
+#header .menu li:nth-child(odd) {
+    background:white;
+}
+#header .menu li:nth-child(even) {
+    background:var(--mid);
+}
+#header .menu li:hover {
+    color: var(--primary);
+}
+#header .dropdown:hover a.dropdown-toggle {
+    background: var(--mid);
+}
+#header .dropdown .menu {
+    background: var(--mid);
+}
+#header .dropdown:hover a {
+    border-top-right-radius: 1em;
+    border-top-left-radius: .25em;
+}
+#header .primary .dropdown .menu a:hover, #greeting .user .dropdown .menu a:hover  {
+    background: none;
+    color: var(--primary);
+}
+#header .primary a {
+    padding: 0.6em .75em;
+}
+#header #greeting .menu {
+    border-top-left-radius: 1em;
+}
+#header .primary.navigation.actions .menu {
+    border-top-right-radius: 1em;
+}
+#header .user a:hover {
+    color: black;
+}
+#header .user a:focus, #header .primary a:focus {
+    color: var(--primary-dark);
+}
+.alert div {
+    border-radius: 1em;
+}
+img.icon {
+    border-radius: 1em;
+}
+.icon .visitor {
+    border-radius: 1em;
+}
+
+#header #greeting .user li.dropdown:first-child a.dropdown-toggle:before {
+    content: "✦ ";
+    color: var(--primary);
+}
+
+
+
+
+
+form dt {
+    border-bottom: 1px solid var(--dark);
+}
+dd .search .autocomplete .input .text, #work_search_query {
+    border-radius: 1em;
+    background: white;
+    border: 1px solid var(--dark);
+    box-shadow: none;
+}
+dd .search .autocomplete .input .text:hover, #work_search_query:hover {
+    border: 1px solid var(--primary);
+}
+dd .search .autocomplete .input .text:focus-visible, #work_search_query:focus-visible {
+    outline: none;
+    border: 1px solid var(--primary);
+}
+.filters .indicator:before {
+    background: linear-gradient(white 50%, var(--mid));
+    color: var(--dark);
+}
+.submit.actions input[type="submit"] {
+    border: 1px solid var(--dark);
+}
+.submit.actions input[type="submit"]:hover {
+    border: 1px solid var(--primary-dark);
+}
+.submit.actions input[type="submit"]:focus {
+    box-shadow: none;
+    color: white;
+    background: var(--primary);
+    border: 1px solid var(--primary-dark);
+}
+select {
+    background: white;
+    border-radius: 1em;
+}
+#greeting {
+    margin-top: .75em;
+    p.icon {
+        padding: 0.3em 0.125em 0;
+    }
+}
+
+
+.heading a:hover {
+    background:none;
+    color: var(--primary);
+}
+.heading a {
+    border-bottom: 1px dotted var(--dark);
+}
+a:visited, a:hover, a:visited:hover {
+    color: var(--primary);
+}
+.actions a, .actions a:link, .action, .action:link, .actions button, .actions input, input[type="submit"], button, .actions label, .work.navigation.actions li a {
+    background: linear-gradient(white 50%, var(--mid));
+    border: 1px solid var(--dark);
+    border-radius: 1em;
+    padding: .25em;
+    padding-left:1em;
+    padding-right: 1em;
+    padding-top: .35em;
+    color: black;
+}
+.current, .actions a.current, .actions a:link.current, .action.current, .action:link.current, .actions button.current, .actions input.current, input[type="submit"].current, button.current, .actions label.current, .work.navigation.actions li a.current {
+    background: var(--primary);
+    border: 1px solid var(--primary-dark);
+    border-radius: 1em;
+    padding: .25em;
+    padding-left:1em;
+    padding-right: 1em;
+    padding-top: .35em;
+    box-shadow: none;
+    color: white;
+}
+.actions a:hover, .actions a:link:hover, .action:hover, .action:link:hover, .actions button:hover, .actions input:hover, input[type="submit"]:hover, button:hover, .actions label:hover, .actions li a:hover, .work.navigation.actions li a:hover {
+    background: var(--primary);
+    border: 1px solid var(--primary-dark);
+    box-shadow: none;
+    color: white;
+}
+
+.actions a:active, .actions a:link:active, .action:active, .action:link:active, .actions button:active, .actions input:active, input[type="submit"]:active, button:active, .actions label:active, .actions li a:active, .work.navigation.actions li a:active {
+    background: var(--primary);
+    border: 1px solid var(--primary-dark);
+    box-shadow: none;
+    color: white;
+}
+.actions a:focus, .actions a:link:focus, .action:focus, .action:link:focus, .actions button:focus, .actions input:focus, input[type="submit"]:focus, button:focus, .actions label:focus, .actions li a:focus, .work.navigation.actions li a:focus {
+    background: var(--primary);
+    border: 1px solid var(--primary-dark);
+    box-shadow: none;
+    color: white;
+}
+#header #search .button {
+    border: 1px solid var(--primary);
+}
+#header #search .button:hover {
+    border: 1px solid var(--primary-dark);
+}
+#header #search .text {
+    background: white;
+    border: 1px solid var(--primary);
+    padding: 4px;
+}
+#header #search .text:hover, #header #search .text:focus {
+    box-shadow: none;
+    border: 1px solid var(--primary-dark);
+    background: var(--mid);
+}
+
+fieldset, form dl, fieldset dl dl, fieldset fieldset fieldset, fieldset fieldset dl dl, dd.hideme, form blockquote.userstuff {
+    background: var(--mid);
+    border: 1px solid var(--dark);
+    border-radius: 1em;
+    box-shadow: none;
+}
+fieldset dl {
+    border: none;
+}
+button .expander:focus {
+    border: none;
+}
+
+
+div .post.comment {
+    border: none;
+}
+.comment div.icon {
+    border: none;
+}
+.comment h4.byline {
+    background: var(--dark);
+    border-radius: 1em;
+    padding-right: 1em;
+}
+.thread div.comment, li.comment {
+    background: var(--mid);
+    padding: 1em;
+}
+
+.LV_invalid_field, input.LV_invalid_field:hover, input.LV_invalid_field:active, textarea.LV_invalid_field:hover, textarea.LV_invalid_field:active {
+    border: 1px solid var(--primary);
+}
+.comment_form {
+    border-radius: 1em;
+    border: 1px solid var(--dark);
+    box-shadow: none;
+}
+.instructions.comment_form {
+    border: none;
+}
+li.comment.group {
+    border-radius: 1em;
+}
+
+textarea {
+    padding: 5px;
+}
+#kudos .kudos a {
+    border-bottom: 1px dotted var(--dark);
+}
+.kudos {
+    line-height: 1.75em;
+}
+
+.blurb ul.required-tags li {
+    margin-bottom: 3px;
+}
+.blurb ul.required-tags li+li+li+li{
+    top: 28px;
+}
+.blurb ul.required-tags li a {
+    border-radius: .25em;
+}
+.required-tags .rating-notrated, .required-tags .category-none, .required-tags .warning-no, .status .count {
+    background: var(--mid);
+}
+
+
+
+
+
+
+
+/* fic search */
+.datetime {
+    font-size: .75em;
+}
+.work .header {
+    margin-bottom: 2em;
+}
+.work ul.tags, .bookmark ul.tags, .series ul.tags {
+    display: inline-flex;
+    flex-wrap: wrap;
+}
+
+.blurb h4 a:link, .blurb h4 img {
+    vertical-align: baseline;
+}
+.work ul.tags li, .bookmark ul.tags li, .collection ul.tags li, .series ul.tags li {
+    margin-right: .4em;
+    margin-bottom: .25em;
+}
+.work .header h4, .bookmark.blurb h4, .collection .header h4, .series .header h4 {
+    font-weight: bolder;
+    font-size: 1.3em;
+    padding-bottom: .5em;
+}
+.work .header h4 a, .bookmark.blurb h4 a, .collection .header h4 a, .series .header h4 a {
+    border-bottom: none;
+    color: var(--primary);
+}
+.work .header h4 a:hover, .bookmark.blurb h4 a:hover, .collection .header h4 a:hover, .series .header h4 a:hover {
+    color:var(--primary-dark);
+}
+.work .header h4 a:visited, .bookmark.blurb h4 a:visited, .collection .header h4 a:visited, .series .header h4 a:visited {
+    color:var(--primary-dark);
+}
+
+.work .header h5 a, .bookmark.blurb h5 a {
+    border-bottom: 1px dotted var(--dark);
+}
+.work .header h5 a:hover, .bookmark.blurb h5 a:hover, a.tag:hover {
+    background: none;
+    color:var(--primary);
+}
+.work .header h5 a:visited:hover, .bookmark.blurb h5 a:visited:hover {
+    color: var(--primary-dark);
+}
+
+.work .work.blurb, .work.meta, .bookmark.blurb, .series .series.blurb, .media.fandom.index.group .medium.listbox.group, .letter.listbox.group, .collection.picture.blurb.group {
+    border-radius: 1em;
+    border: 1px solid var(--dark);
+    outline: 3px solid white;
+    outline-offset: -4px;
+    background: linear-gradient(white 30%, var(--primary-light));
+    padding: 1.5em;
+    box-shadow: 0px 0px 3px var(--mid);
+}
+
+
+.commas li:after {
+    content: "";
+ }
+.tags.commas li {
+    padding: .25em;
+    padding-left: 1em;
+    padding-right: 1em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: .3em;
+    margin-bottom: .3em;
+ }
+
+.warnings a.tag {
+    border: none;
+    color: white;
+    font-weight: normal;
+}
+.warnings .tag:before {
+    content: "⚠︎ ";
+}
+li.warnings {
+    background-color: var(--primary);
+    border-radius: 1em;
+    border: 1px solid var(--primary);
+}
+li.warnings:hover {
+    background: var(--primary-dark);
+    border: 1px solid var(--primary-dark);
+}
+li.warnings:hover .tag, li.warnings:hover .tag:visited {
+    color: white;
+}
+
+.relationships .tag {
+    background: none;
+    border: none;
+}
+.relationships .tag:before {
+    content: "❤︎ ";
+    color:var(--primary);
+}
+li.relationships {
+    background: var(--mid);
+    border: 1px solid var(--mid);
+    border-radius: 1em;
+}
+li.relationships:hover {
+    border: 1px solid var(--primary);
+}
+li.relationships:hover .tag, li.relationships:hover .tag:visited {
+    color: var(--primary);
+}
+
+.characters a.tag, .freeforms a.tag {
+    background:none;
+    border: none;
+ }
+ li.characters, li.freeforms {
+    background: white;
+    border: 1px solid var(--mid);
+    border-radius: 1em;
+ }
+li.characters:hover, li.freeforms:hover {
+    border: 1px solid var(--primary);
+}
+li.characters:hover .tag, li.characters:hover .tag:visited, li.freeforms:hover .tag, li.freeforms:hover .tag:visited {
+    color: var(--primary);
+}
+
+
+.blurb blockquote {
+    margin-top: 2em;
+    text-align: left;
+    border-left: 3px solid var(--primary);
+    padding-left: 1em;
+ }
+
+.bookmarks a:hover {
+    color: var(--primary);
+}
+.work.blurb .series:before {
+    content: "✦ ";
+}
+.work.meta.group .series:before, .series.meta.group:before {
+    content: "";
+}
+
+.work .stats a:hover {
+    color: var(--primary);
+}
+.bookmark .user {
+    border-radius: 1em;
+    border: 1px solid var(--dark);
+    background: var(--mid);
+}
+.bookmark .count a {
+    color: var(--primary);
+}
+.bookmark span.count {
+    background: var(--mid);
+}
+p.status {
+    right: 1.5em;
+}
+.series.meta.group {
+    background: var(--mid);
+    border: 1px solid var(--dark);
+    box-shadow: none;
+    border-radius: 1em;
+}
+.wrapper:has(> table, > .meta) {
+    box-shadow: none;
+}
+
+
+/* in-fic title card */
+.work .wrapper {
+    box-shadow: none;
+}
+.work .wrapper .work.meta.group {
+    padding: 1.5em;
+}
+ul.work.navigation.actions {
+    border: none;
+    background: none;
+    outline: none;
+}
+.wrapper .work dd ul li a {
+    border:none;
+}
+.wrapper .work .category ul li:after, .wrapper .work .fandom ul li:after, .wrapper .work .relationship ul li:after, .wrapper .work .character ul li:after, .wrapper .work .freeform ul li:after {
+    content: " ";
+}
+.work.meta.group dt.tags {
+    margin-bottom: .5em;
+}
+dl.meta dd ul.commas {
+    display: inline-flex;
+    flex-wrap: wrap;
+}
+dl.meta dd.tags ul li, dl.meta dd.commas ul li {
+    padding: .25em;
+    padding-left: 1em;
+    padding-right: 1em;
+    margin-left: 0;
+    margin-right: .3em;
+    margin-top: .1em;
+    margin-bottom: .3em;
+}
+.meta dd ul li {
+    padding-inline-end: 0;
+}
+.wrapper .work .rating ul li a {
+    border-bottom: 1px dotted var(--dark);
+}
+.wrapper .work .rating ul li a:hover {
+    background: none;
+    color: var(--primary);
+}
+.wrapper .work .rating ul li a:visited:hover {
+    color: var(--primary-dark);
+}
+
+.wrapper .work .warning ul li a {
+    font-weight: normal;
+    color: white;
+}
+.wrapper .work .warning ul li a:before {
+    content: "⚠︎ ";
+}
+.wrapper .work .warning ul li {
+    background-color: var(--primary);
+    padding: .25em;
+    padding-left:1em;
+    padding-right: 1em;
+    border-radius: 1em;
+    border: 1px solid var(--primary);
+}
+.wrapper .work .warning ul li:hover {
+    background: var(--primary-dark);
+    border: 1px solid var(--primary-dark);
+}
+span.series .divider {
+    color: var(--primary);
+}
+
+
+.wrapper .work .category ul li, .wrapper .work .fandom ul li, .wrapper .work .relationship ul li {
+    background: var(--mid);
+    border-radius: 1em;
+    border: 1px solid var(--mid);
+}
+.wrapper .work .relationship ul li a.tag:before {
+    content: "❤︎ ";
+    color:var(--primary)
+}
+.wrapper .work .category ul li:hover, .wrapper .work .fandom ul li:hover, .wrapper .work .relationship ul li:hover {
+    border: 1px solid var(--primary);
+}
+.wrapper .work .category ul li:hover a.tag,
+.wrapper .work .fandom ul li:hover a.tag,
+.wrapper .work .relationship ul li:hover a.tag,
+.wrapper .work .category ul li:hover a.tag:visited,
+.wrapper .work .fandom ul li:hover a.tag:visited,
+.wrapper .work .relationship ul li:hover a.tag:visited {
+    color: var(--primary);
+}
+
+.wrapper .work .character ul li, .wrapper .work .freeform ul li {
+    border-radius: 1em;
+    border: 1px solid var(--mid);
+    background: white;
+}
+.wrapper .work .character ul li:hover, .wrapper .work .freeform ul li:hover {
+    border: 1px solid var(--primary);
+    background: white;
+}
+.wrapper .work .character ul li:hover a.tag, 
+.wrapper .work .freeform ul li:hover a.tag,
+.wrapper .work .character ul li:hover a.tag:visited,
+.wrapper .work .freeform ul li:hover a.tag:visited {
+    color: var(--primary);
+}
+
+
+
+
+
+
+
+
+
+/* fandoms page */
+.media-index.region .heading {
+    font-weight: normal;
+}
+.media-index.region .listbox {
+    background: none;
+    border: none;
+    border-bottom: 2px solid var(--mid);
+    box-shadow: none;
+    padding-top: 1em;
+    padding-left: 1em;
+ }
+
+.media-index.region .listbox .heading a {
+    border-bottom: none;
+    font-weight: bold;
+    font-size: 1.25em;
+    color:var(--primary);
+ }
+.media-index.region .listbox .heading a:before {
+    content: "✦ ";
+}
+.media-index.region .listbox .heading a:hover {
+    color: var(--primary-dark);
+}
+
+.media-index.region .listbox .index  {
+    box-shadow: none;
+ }
+
+.media-index.region .listbox .index li {
+    background: none;
+    border: none;
+    border-radius: 1em;;
+    padding: .25em;
+    padding-left: 1em;
+    padding-right: 1em;
+    text-decoration: none;
+ }
+
+.media-index.region .listbox .index li:nth-child(odd){
+    background: var(--mid);
+    border: 1px solid var(--dark);
+    border-radius: 1em;
+ }
+.media-index.region .listbox .index li:nth-child(even){
+    border: 1px solid var(--mid);
+    background: white;
+    border-radius: 1em;
+ }
+.media-index.region .listbox .index li:nth-child(odd):hover {
+    background: var(--mid);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+ }
+ .media-index.region .listbox .index li:nth-child(even):hover {
+    background: white;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+ }
+.media-index.region .listbox .index li:hover a {
+    background:none;
+    color: var(--primary);
+}
+
+
+.media-index.region .listbox .index .tag {
+    border-bottom: none;
+ }
+
+.media-index.region .listbox .actions a {
+    background: var(--primary);
+    padding: .25em;
+    padding-left: 1em;
+    padding-right: 1em;
+    padding-top: .35em;
+    border-radius: 1em;
+    border: 1px solid var(--primary);
+    color: white;
+    font-weight: normal;
+    margin-right: .5em;
+ }
+.media-index.region .listbox .actions a:hover {
+    box-shadow: none;
+    background: var(--primary-dark);
+    border: 1px solid var(--primary-dark);
+ }
+.listbox .index {
+    background: none;
+}
+.alphabet .heading a {
+    border: none;
+}
+
+
+
+
+/* profile fixes */
+
+.fandoms.heading a.tag {
+    line-height: 1.5em;
+}
+.header .fandoms.heading {
+    margin-bottom: 2em;
+}
+.own.user.module.group {
+    border-radius: .5em;
+    border: 1px solid var(--mid);
+    background: var(--mid);
+}
+.user.home div {
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+.user.home div dl.meta {
+    border: 1px solid var(--dark);
+    background: var(--mid);
+    border-radius: 1em;
+}
+.index.group {
+    box-shadow: none;
+}
+#dashboard a:hover {
+    color: black;
+    background: var(--dark);
+}
+#dashboard .current {
+    background: var(--primary);
+    border-radius: 1em;
+    color: white;
+}
+
+#dashboard {
+    background: var(--mid);
+    border: 1px solid var(--dark);
+    border-radius: 1em;
+}
+form.verbose legend, .verbose form legend, .verbose form legend, .verbose .work legend {
+    background-color: var(--primary);
+    padding: .25em;
+    padding-left:1em;
+    padding-right: 1em;
+    border-radius: 1em;;
+    border: 1px solid var(--primary);
+    font-weight: normal;
+    color: white;
+    box-shadow: none;
+}
+.verbose .work.meta, .verbose.post.work .work.text {
+    background: var(--mid);
+    outline: none;
+    border: 1px solid var(--dark);
+    box-shadow: none;
+}
+.verbose.post.work input[type="text"], .verbose.post.work textarea {
+    background: white;
+    box-shadow: none;
+    border: 1px solid var(--dark);
+    border-radius: 1em;
+}
+verbose.post.work input[type="text"]:hover, .verbose.post.work textarea:hover {
+    border: 1px solid var(--primary);
+}
+.verbose.post.work input[type="text"]:focus-visible, .verbose.post.work textarea:focus-visible {
+    border: 1px solid var(--primary);
+    outline: none;
+}
+.reading h4.viewed {
+    background: var(--mid);
+    padding: .25em;
+    padding-left: 1em;
+    padding-right: 1em;
+    border-radius: 1em;;
+    border: 1px solid var(--dark);
+}
+@media screen and (max-width: 62em), handheld {
+    #dashboard {
+        padding: 1em;
+    }
+}
+
+
+
+
+/* fic body */
+.title.heading {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.75em;
+}
+.summary.module .userstuff {
+    border-left: 2px solid var(--primary);
+    padding-left: 1em;
+}
+.summary.module h3 {
+    border: none;
+}
+.notes.module h3 {
+    border-bottom: 1px solid black;
+}
+
+.notes.module .associations li:before {
+    content: "✦ "; 
+}
+.summary.module .heading {
+    opacity: 0;
+}
+.preface.group .jump:before {
+    content: "✦ ";
+}
+.chapter.preface.group {
+    border: none;
+}
+
+
+
+
+/* fandom specific */
+.letter.listbox.group {
+    padding: 1em;
+}
+.letter.listbox.group a.tag {
+    border-bottom: 1px dotted var(--dark);
+}
+.letter.listbox.group a.tag:hover {
+    background: none;
+    color: var(--primary);
+}
+.action.top a:hover, .action.top:hover a {
+    color: white;
+}
+
+
+
+/* collections */
+.collection.picture.blurb.group {
+    padding: 1.5em;
+}
+.collection .header {
+    border: none;
+}
+.collection .header h4 a {
+    color: var(--primary);
+}
+.collection .header h4 a:hover {
+    color: var(--primary-dark);  
+}
+#collection-filters .text {
+    background: white;
+    border: 1px solid var(--dark);
+    border-radius: 1em;
+    box-shadow: none;
+}
+#collection-filters .text:focus-visible,
+#collection-filters .text:hover  {
+    border: 1px solid var(--primary);
+    outline: none;
+}
+
+/* home */
+#main .splash .module h3 {
+    color: var(--primary);
+}
+#main .splash li a:before {
+    color: var(--primary);
+}
